@@ -1,0 +1,51 @@
+newPlatformDefault(-95, 2, -95, 10, 30, 10); //start
+newPlatformDefault(-80, 2, -90, 10, 30, 10);
+newPlatformDefault(-65, 2, -82, 10, 30, 15);
+newPlatformDefault(-44, 2, -82, 16, 30, 5);
+newPlatformDefault(-28, 2, -65, 10, 30, 20);
+
+newPlatformDefault(-20, 2, -43, 10, 30, 13);
+newPlatformFake(-36, 2, -43, 10, 30, 13);
+
+newPlatformDefault(-28, 2, -27, 13, 1, 7);
+newPlatformDefault(-46, 2, -25, 11, 1, 11);
+newPlatformDefault(-42, 7, -29, 11, 5, 5);//obrocona 9 sciana
+newPlatformDefault(-60, 2, -25, 11, 1, 11);
+newPlatformMoving(-83, 2, -23, 10, 1, 8, "toRight", -83, -73, "x", 0.1);
+
+newPlatformDefault(-93, 2, -20, 8, 1, 8); //checkpoint
+
+newPlatformDefault(-91, 2, -10, 5, 1, 8); 
+newPlatformDefault(-85, 2, 1, 9, 1, 8);
+newPlatformDefault(-73, 2, 1, 7, 1, 7);//obrocona 15
+newPlatformDefault(-62, 2, 2, 10, 1, 7);
+newPlatformDefault(-53, 2, 2, 4, 1, 13);
+newPlatformDefault(-40, 2, 2, 12, 1, 7);
+newPlatformDefault(-30, 2, 10, 6, 1, 6);//obrocona 19
+newPlatformDefault(-25, 2, 20, 6, 1, 10);
+newPlatformFake(-33, 2, 20, 6, 1, 10);
+
+newPlatformDefault(-30, 2, 34, 8, 1, 8);//checkpoint
+
+newPlatformMoving(-30, 2, 45, 7, 1, 8, "toRight", 45, 93, "z", 0.1);
+newPlatformDefault(-20, 2, 93, 10, 1, 10);
+newPlatformDefault(-5, 2, 93, 12, 1, 8);//obrocona 25
+newPlatformDefault(9, 2, 93, 9, 1, 8);
+newPlatformDefault(16, 12, 93, 18, 3, 3);//obrocona 27 wiatrak
+newPlatformDefault(23, 2, 93, 9, 1, 8);
+newPlatformDefault(34, 2, 93, 4, 1, 10);
+newPlatformDefault(40, 2, 93, 4, 1, 10);
+newPlatformDefault(48, 2, 93, 4, 1, 10);
+newPlatformDefault(57, 2, 93, 4, 1, 10);
+newPlatformDefault(68, 2, 93, 7, 1, 7);
+newPlatformDefault(65, 6, 92, 8, 1, 5);//obrocona 34 sciana
+newPlatformDefault(78, 2, 85, 7, 1, 7);
+newPlatformMoving(78, 2, 30, 7, 1, 9, "toRight", 30, 70, "z", 0.3);
+newPlatformDefault(78, 2, 19, 7, 1, 13);//obrocona 37 sciana
+newPlatformDefault(79, 2, 3, 6, 1, 6);
+newPlatformDefault(70, 2, 2, 6, 1, 6);
+newPlatformDefault(63, 2, 9, 6, 1, 6);
+newPlatformDefault(61, 6, 8, 8, 1, 4);//obrocona 41
+newPlatformDefault(53, 2, 11, 5, 1, 5);
+newPlatformMoving(53, 2, 20, 6, 1, 7, "toRight", 20, 45, "z", 0.4);
+newPlatformDefault(53, 2, 55, 4, 1, 4);//win

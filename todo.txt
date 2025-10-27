@@ -1,0 +1,13 @@
+////////platformy z checkpointami i z "wiatrakami"
+
+//////dokonczyc mape
+
+/////menu i end screen
+
+//////licznik czasu proby
+
+*escape button (opcje reset menu)
+
+//////////tekstury
+
+////////*poprawka wizualna strzalki
